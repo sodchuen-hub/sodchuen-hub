@@ -4,7 +4,7 @@
 
 I turn internal workflow problems into working software — web applications, chatbots, and AI-powered automation used in daily company operations. I own the full cycle: gathering requirements from real users, building the tool, and keeping it running.
 
-📍 Phitsanulok, Thailand · 📫 watcharaphon.pt@gmail.com · 🌐 [Portfolio](https://sodchuen-hub.github.io)
+ 🌐 [Portfolio](https://sodchuen-hub.github.io)
 
 ---
 

@@ -1,4 +1,4 @@
-# Hi, I'm Watcharaphon Phengthet 👋
+# Hi, I'm IT of Sodchuen2528 corporation  👋
 
 **Internal Tools Developer · AI Integration Engineer**
 

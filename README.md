@@ -4,9 +4,6 @@
 
 I turn internal workflow problems into working software — web applications, chatbots, and AI-powered automation used in daily company operations. I own the full cycle: gathering requirements from real users, building the tool, and keeping it running.
 
- 🌐 [Portfolio](https://sodchuen-hub.github.io)
-
----
 
 ## 🛠 What I Work With
 
@@ -49,15 +46,4 @@ I turn internal workflow problems into working software — web applications, ch
 | **Internal AI Chatbot** | AI assistant for internal Q&A, powered by LLM APIs | Python · OpenAI API · Claude API |
 | **AI Reels Automation** | Prepares edited Reels video clips for CapCut, cutting repetitive editing steps | Python · AI APIs |
 
----
 
-## 🎓 Background
-
-- B.Eng. in Computer Engineering — Pibulsongkram Rajabhat University (2020–2024)
-- Previously worked on web / UX-UI design projects — I design the interfaces I build
-- Startup Thailand League (2022–2023) · Cyber Hackathon 2023
-
-## 📬 Contact
-
-- Email: **watcharaphon.pt@gmail.com**
-- Portfolio: **https://sodchuen-hub.github.io**
